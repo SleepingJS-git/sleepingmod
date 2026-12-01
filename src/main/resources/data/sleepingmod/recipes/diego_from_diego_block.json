@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "sleepingmod:diego_block"
+    }
+  ],
+  "result": {
+    "item": "sleepingmod:diego",
+    "count": 9
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 0.7,
+  "group": "skinny_gyro",
+  "ingredient": {
+    "item": "sleepingmod:gyro"
+  },
+  "result": "sleepingmod:skinny_gyro"
+}

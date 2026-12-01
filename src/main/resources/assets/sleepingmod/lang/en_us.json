@@ -1,0 +1,15 @@
+{
+  "item.sleepingmod.gyro": "Gyro",
+  "item.sleepingmod.skinny_gyro": "Skinny Gyro",
+  "item.sleepingmod.diego": "Diego",
+  "item.sleepingmod.metal_detector": "Metal Detector",
+  "item.sleepingmod.jobin": "Jobin",
+
+
+  "effect.sleepingmod.stacking": "Heat",
+
+  "block.sleepingmod.diego_block": "Block of Diego",
+
+  "creativetab.sleeping_tab": "Sleeping's Tab"
+
+}
